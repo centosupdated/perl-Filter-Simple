@@ -1,7 +1,7 @@
 %global base_version 0.91
 Name:           perl-Filter-Simple
 Version:        0.92
-Release:        366%{?dist}
+Release:        367%{?dist}
 Summary:        Simplified Perl source filtering
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -56,6 +56,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.92-367
+- Rebuild with enable hardening (bug #1636329)
+
 * Sat Feb 11 2017 Fedora Release Engineering <releng@fedoraproject.org> - 0.92-366
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_26_Mass_Rebuild
 
